@@ -1,0 +1,16 @@
+- `[x]` Step 1: Initialize Git and Create Directories
+- `[x]` Step 2: Build Node.js + Express Backend
+    - `[x]` Initialize server and package dependencies
+    - `[x]` Configure Mongoose & MongoDB Connection
+    - `[x]` Define Database Models (Job, HiringRequest, Candidate, Contact)
+    - `[x]` Create API Routes (Jobs, Hiring, Candidates, Contact)
+    - `[x]` Write database seeding script for sample jobs
+- `[x]` Step 3: Build Next.js Client
+    - `[x]` Initialize client with create-next-app
+    - `[x]` Set up styling configuration (tailwind.config.js, colors, premium typography)
+    - `[x]` Implement core components (Navbar, Footer, CustomCursor, Preloader)
+    - `[x]` Create pages (Home, About, Employers, Candidates, Jobs, Job Details, Contact)
+    - `[x]` Integrate frontend forms with Express backend APIs
+- `[x]` Step 4: Verification and Polish
+    - `[x]` Seed database and run backend/frontend together
+    - `[x]` Perform manual form submission tests and responsiveness check

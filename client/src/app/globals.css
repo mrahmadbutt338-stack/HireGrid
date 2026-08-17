@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --navy: #1B375F;
+    --gold: #C6A057;
+    --cream: #F7F4EC;
+    --white: #FFFFFF;
+    --dark: #1A1A1A;
+    --light-gray: #EAE5D9;
+  }
+
+  body {
+    background-color: var(--cream);
+    color: var(--dark);
+    font-family: 'Outfit', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Utilities or Core Styling */
+.text-gold {
+  color: var(--gold);
+}
+.bg-navy {
+  background-color: var(--navy);
+}
+.bg-gold {
+  background-color: var(--gold);
+}
+.bg-cream {
+  background-color: var(--cream);
+}
+.text-navy {
+  color: var(--navy);
+}
+.border-gold {
+  border-color: var(--gold);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--navy);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
